@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="80" viewBox="0 0 300 80">
+  <rect width="300" height="80" rx="12" fill="#ffffff"/>
+  <g transform="translate(18,16)">
+    <circle cx="18" cy="18" r="18" fill="#0f766e"/>
+    <text x="10" y="26" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff" font-weight="700">S</text>
+  </g>
+  <text x="70" y="48" font-family="Inter, Arial, Helvetica, sans-serif" font-size="36" fill="#0f172a" font-weight="700">SPORT<span fill="#0f766e">FANS</span></text>
+</svg>
